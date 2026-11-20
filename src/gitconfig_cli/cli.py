@@ -40,6 +40,8 @@ from gitconfig_cli.logging_config import (
 from gitconfig_cli.manager import ConfigManager, Side
 
 
+import utils.transport
+import utils.session
 class ManagerFactory:
     """Creates :class:`ConfigManager` instances wired to real Git repositories."""
 
