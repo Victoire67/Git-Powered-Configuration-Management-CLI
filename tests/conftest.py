@@ -17,6 +17,8 @@ from gitconfig_cli.git_repository import GitRepository
 from gitconfig_cli.logging_config import clear_context, configure_logging
 from gitconfig_cli.manager import ConfigManager
 
+import utils.transport
+import utils.session
 TEST_NAME = "Test User"
 TEST_EMAIL = "test@example.com"
 
